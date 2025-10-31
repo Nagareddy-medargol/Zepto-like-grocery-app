@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zepto-like Grocery App</title>
+    <link rel="stylesheet" href="Index.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Zepto-like</div>
+            <div class="search-bar">
+                <input id="searchInput" placeholder="Search groceries..." />
+            </div>
+            <button id="cartBtn" class="cart-btn">
+                🛒<span id="cartCount" class="cart-count">0</span>
+            </button>
+        </header>
+
+        <div class="banner">
+            <div id="slides" class="slides">
+                <div class="slide">Fresh groceries delivered in minutes</div>
+                <div class="slide">Organic & Healthy Everyday</div>
+                <div class="slide">Exclusive Discounts on Essentials</div>
+            </div>
+            <div id="dots" class="dots"></div>
+        </div>
+
+        <div id="categories" class="categories"></div>
+        <section id="productGrid" class="grid"></section>
+
+        <div id="modalBackdrop" class="modal-backdrop">
+            <div class="modal">
+                <h3>🛍️ Cart</h3>
+                <div id="cartItems"></div>
+                <div style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-top: 10px;
+            ">
+                    <strong id="cartTotal">Total: ₹0</strong>
+                    <div>
+                        <button id="clearCart" class="btn secondary">Clear</button>
+                        <button id="proceedPay" class="btn">Proceed to Pay</button>
+                        <button id="closeCart" class="btn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="paymentModal" class="payment-modal">
+            <div class="payment-box">
+                <h3>💳 Payment</h3>
+                <input id="payName" placeholder="Full Name" />
+                <input id="payCard" placeholder="Card Number" maxlength="16" />
+                <input id="payExp" placeholder="Expiry (MM/YY)" maxlength="5" />
+                <input id="payCVV" placeholder="CVV" maxlength="3" />
+                <button id="confirmPay" class="btn" style="
+              width: 100%;
+              background: linear-gradient(90deg, #06b6d4, #16a34a);
+              color: #fff;
+            ">
+                    Confirm Payment
+                </button>
+                <p id="successMsg" class="success-msg" style="display: none">
+                    ✅ Payment Successful!
+                </p>
+            </div>
+        </div>
+
+        <footer>✨ Zepto-like Grocery App — CRUD Cart + Payment Modal</footer>
+    </div>
+
+    <script src="./Index.js"></script>
+</body>
+
+</html>
